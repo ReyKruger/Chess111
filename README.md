@@ -20,7 +20,7 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matterâ€
 
 ## How to Play
 
-1. Go to `reykruger.github.io/Chess111/Chess111.html`
+1. Go to reykruger.github.io/Chess111/Chess111.html
 2. Enjoy!
 
 ---
