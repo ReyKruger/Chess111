@@ -1,0 +1,33 @@
+# ♟️ Chess111 ♟️
+
+**Bobby Fischer invented Chess960 so grandmasters couldn't memorize openings. Chess111 ensures nobody can play chess at all.**
+
+Chess111 is a browser-based chess variant where your actual Elo doesn't matter—because the game actively sabotages you until you play like a 100-rated bot. Find a brilliant tactic? Watch your `!!` badge morph into a `??` in real time as your piece teleports onto an undefended blunder square. Developed by Rey Kruger (2026).
+
+---
+
+## Features
+
+* **Real-Time Move Sabotage:** Opening **Book moves** are safe, but any Good, Excellent, Great (`!`), or Brilliant (`!!`) move briefly celebrates your genius before violently morphing into a Blunder (`??`) and teleporting your piece into danger.
+* **Live Evaluation Bar & Animations:** Custom Chess.com-style SVG move badges, Web Audio sound effects, and an evaluation bar that spikes in your favor before crashing down into oblivion.
+* **Full Board Controls:** Supports click-to-move, smooth drag-and-drop, right-click square highlights, and right-click analysis arrows.
+* **Shared Tilt-Loop Elo System:**
+  * Turn **Sabotage OFF** to farm easy Elo (`+15` / `-12`) and inflate your ego.
+  * Turn **Sabotage ON** to test your hubris (`+50` / `-50`) and watch your rating evaporate.
+* **Demotable Title Ladder:** Earn custom maroon title badges starting at 1500 Elo (`FM` False Master, `CM` Cope Master, `IM` Illusion Master, `GM` Griefed Master, `SGM` Stockholm Grandmaster). Unlike FIDE, **you lose your title the second your rating drops**—leaving only a faded ghost of your peak rating underneath to haunt you.
+
+---
+
+## How to Play
+
+1. Clone the repository or download `index.html`.
+2. Open `index.html` directly in any modern web browser (no build tools or dependencies required).
+3. Survive the opening, make a great move, and watch everything fall apart.
+
+---
+
+## Built With
+
+* HTML5 / CSS3 / Vanilla JavaScript
+* [chess.js](https://github.com) for move validation and game state
+* Inline Cburnett-style SVG pieces & Web Audio API sound synthesis
