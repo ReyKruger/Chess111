@@ -20,9 +20,8 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matterâ€
 
 ## How to Play
 
-1. Clone the repository or download `index.html`.
-2. Open `index.html` directly in any modern web browser (no build tools or dependencies required).
-3. Survive the opening, make a great move, and watch everything fall apart.
+1. Go to `reykruger.github.io/Chess111/Chess111.html`
+2. Enjoy!
 
 ---
 
@@ -31,3 +30,14 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matterâ€
 * HTML5 / CSS3 / Vanilla JavaScript
 * [chess.js](https://github.com) for move validation and game state
 * Inline Cburnett-style SVG pieces & Web Audio API sound synthesis
+
+---
+
+## Disclaimer
+
+* The PGN is not properly formatted; it is just a list of the moves you have played.
+* The icons are not given based on proper engine evaluation. Moves are classified by simple rules:
+  - Brilliant: checkmate, promotion, or winning a minor piece or more for free.
+  - Great: a safe check, or capturing something worth more than your piece.
+  - Excellent: a safe capture, castling, or developing a piece from the back rank.
+  - Good: everything else.
