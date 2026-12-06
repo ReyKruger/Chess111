@@ -34,6 +34,13 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matterâ€
 
 ---
 
+## FAQ
+
+* Why is Stockfish Elo lower than my Elo?
+  - To make it easier to play Sabotage mode! Or would you rather play Sabotage mode against a Grandmaster-level bot?
+
+---
+
 ## Disclaimer
 
 * The PGN is not properly formatted; it is just a list of the moves you have played.
