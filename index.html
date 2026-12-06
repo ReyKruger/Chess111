@@ -707,7 +707,7 @@ async function playerMove(from,to,dropped){
     render(); animateMove(mv,dropped); moveSound(mv);
     if(chess.game_over()){ showBadge(mv.to,kind); kindSound(kind); endGame(1300); return; }
     let tele=null;
-    if(kind==='book'||!sabotageOn||Math.random()>=0.69){
+    if(kind==='book'||!sabotageOn||Math.random()>=0.10){
       showBadge(mv.to,kind); kindSound(kind); status(NAME[kind]);
       setEval(materialEval(),450); await wait(1000,id);
     } else tele=await sabotageSeq(mv,id,kind);
