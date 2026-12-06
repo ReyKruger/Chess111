@@ -41,3 +41,4 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matterâ€
   - Great: a safe check, or capturing something worth more than your piece.
   - Excellent: a safe capture, castling, or developing a piece from the back rank.
   - Good: everything else.
+* May not work well on mobile. You have been warned!
