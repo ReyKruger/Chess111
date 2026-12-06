@@ -8,7 +8,7 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matterâ€
 
 ## Features
 
-* **Real-Time Move Sabotage:** Opening **Book moves** are safe, but any Good, Excellent, Great (`!`), or Brilliant (`!!`) move briefly celebrates your genius before violently morphing into a Blunder (`??`) and teleporting your piece into danger.
+* **Real-Time Move Sabotage:** Opening **Book moves** are safe, but there is a chance (53%) that any Good, Excellent, Great (`!`), or Brilliant (`!!`) move briefly celebrates your genius before violently morphing into a Blunder (`??`) and teleporting your piece into danger.
 * **Live Evaluation Bar & Animations:** Custom Chess.com-style SVG move badges, Web Audio sound effects, and an evaluation bar that spikes in your favor before crashing down into oblivion.
 * **Full Board Controls:** Supports click-to-move, smooth drag-and-drop, right-click square highlights, and right-click analysis arrows.
 * **Shared Tilt-Loop Elo System:**
