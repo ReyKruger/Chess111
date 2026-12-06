@@ -1,4 +1,4 @@
-# ♟️ Chess111 ♟️
+# ♟️ Chess111 (version 2.1)♟️
 
 **Bobby Fischer invented Chess960 so grandmasters couldn't memorize openings. Chess111 ensures nobody can play chess at all.**
 
