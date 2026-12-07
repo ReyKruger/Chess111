@@ -1,4 +1,4 @@
-# ♟️ Chess111 (version 3.1)♟️
+# ♟️ Chess111 (version 3.2)♟️
 
 **Bobby Fischer invented Chess960 so grandmasters couldn't memorize openings. Chess111 ensures nobody can play chess at all.**
 
@@ -18,6 +18,7 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matter, 
   * **Normal (53%):** Test your hubris (`+50` win / `+15` draw / `-50` loss) and watch your rating evaporate.
   * **Hell (100%):** Pure masochism (`+150` win / `+50` draw / `-25` loss) where every non-book move self-destructs.
 * **Demotable Title Ladder:** Earn custom maroon title badges starting at 1500 Elo (`FM` False Master, `CM` Cope Master, `IM` Illusion Master, `GM` Griefed Master, `SGM` Stockholm Grandmaster). Unlike FIDE, you lose your title the second your rating drops, leaving only a faded ghost of your peak rating underneath to haunt you.
+* **Past Games:** View past games, saved directly in your browser!
 
 ---
 
