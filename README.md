@@ -1,4 +1,4 @@
-# ♟️ Chess111 (version 2.2)♟️
+# ♟️ Chess111 (version 3.0)♟️
 
 **Bobby Fischer invented Chess960 so grandmasters couldn't memorize openings. Chess111 ensures nobody can play chess at all.**
 
@@ -12,8 +12,11 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matter, 
 * **Live Evaluation Bar & Animations:** Custom Chess.com-style SVG move badges, Web Audio sound effects, and an evaluation bar (provided by Stockfish analysis) that spikes in your favor before crashing down into oblivion.
 * **Full Board Controls:** Supports click-to-move, smooth drag-and-drop, right-click square highlights, and right-click analysis arrows.
 * **Shared Tilt-Loop Elo System:**
-  * Turn **Sabotage OFF** to farm easy Elo (`+15` / `-12`) and inflate your ego.
-  * Turn **Sabotage ON** to test your hubris (`+50` / `-50`) and watch your rating evaporate.
+  * **Sabotage OFF (0%):** Farm easy Elo (`+15` win / `0` draw / `-12` loss) and inflate your ego.
+  * **Easy (25%):** Dip your toes into survivable RNG (`+25` win / `+5` draw / `-20` loss).
+  * **MAD (Shared Chaos):** Watch Stockfish's pieces vanish alongside yours (`+35` win / `+10` draw / `-30` loss).
+  * **Normal (53%):** Test your hubris (`+50` win / `+15` draw / `-50` loss) and watch your rating evaporate.
+  * **Hell (100%):** Pure masochism (`+150` win / `+50` draw / `-25` loss) where every non-book move self-destructs.
 * **Demotable Title Ladder:** Earn custom maroon title badges starting at 1500 Elo (`FM` False Master, `CM` Cope Master, `IM` Illusion Master, `GM` Griefed Master, `SGM` Stockholm Grandmaster). Unlike FIDE, you lose your title the second your rating drops, leaving only a faded ghost of your peak rating underneath to haunt you.
 
 ---
@@ -38,6 +41,8 @@ Chess111 is a browser-based chess variant where your actual Elo doesn't matter, 
 
 * Why is Stockfish Elo lower than my Elo?
   - To make it easier to play Sabotage mode! Or would you rather play Sabotage mode against a Grandmaster-level bot?
+* Why did you make this?
+  - I dunno man, I wanted everyone to feel the suffering and pain of 100 Elo gameplay.
 
 ---
 
