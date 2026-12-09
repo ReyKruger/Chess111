@@ -2,7 +2,7 @@
 
 **Bobby Fischer invented Chess960 so grandmasters couldn't memorize openings. Chess111 ensures nobody can play chess at all.**
 
-Chess111 is a browser-based chess variant where your actual Elo doesn't matter, because the game actively sabotages you until you play like a 100-rated bot. Find a brilliant tactic? Watch your `!!` badge morph into a `??` in real time as your piece teleports onto an undefended blunder square. Developed by Rey Kruger.
+Chess111 is a browser-based chess variant where your actual Elo doesn't matter, because the game actively sabotages you until you play like a 100-rated bot. Find a brilliant tactic? Watch your `!!` badge morph into a `??` in real time as your piece teleports onto an undefended blunder square.
 
 ---
 
